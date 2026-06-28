@@ -1,0 +1,11 @@
+# Compiled class files
+*.class
+bin/
+
+# Capture files
+*.pcap
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
